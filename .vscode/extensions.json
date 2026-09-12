@@ -1,9 +1,7 @@
 {
-  "recommendations": [
-    "biomejs.biome",
-    "streetsidesoftware.code-spell-checker",
-    "davidanson.vscode-markdownlint",
-    "vitest.explorer",
-    "editorconfig.editorconfig"
-  ]
+    "recommendations": [
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
+    ]
 }
